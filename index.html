@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-0Vq2gJ1+kwCyU0LWBfty/Ex87dc2nLkgFi0eavIOPVA='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-FIsXLI8qgq6Wj5cGqkMBN+3Zcp2acTFLbFEVO1pH0qw='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="加入我的車隊">
-<meta property="og:description" content="用 RideTogether 一起導航、通話">
+<meta property="og:description" content="用揪好騎 Maps 一起導航、通話">
 <title>加入車隊</title>
 <style>
 :root{color-scheme:light dark;--sky:#cfe9f3;--sea:#a9d3ea;--far:#b9d8c4;--mid:#8fc3a0;--near:#5fa67c;--land:#dcebd0;--road:#fff;--edge:#cfc9bd;--card:#fff;--ink:#14241c;--sign:#17694a;--soft:#e6f0ea;--onsoft:#17694a}
@@ -62,7 +62,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #1f74f2;outline-offset:3p
     $('go').href = 'ridetogether://join?k=' + key + '&n=' + encodeURIComponent(name);
     $('go').addEventListener('click', () => {
       // 等系統的「要打開嗎」視窗處理完；已經跳到 App 就不用提示
-      const t = setTimeout(() => { $('tip').textContent = '沒有打開嗎？先安裝 RideTogether，再按一次'; }, 6000);
+      const t = setTimeout(() => { $('tip').textContent = '沒有打開嗎？先安裝揪好騎 Maps，再按一次'; }, 6000);
       document.addEventListener('visibilitychange', () => { clearTimeout(t); $('tip').textContent = ''; }, { once: true });
     });
     $('copy').addEventListener('click', async () => {
