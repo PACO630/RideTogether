@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>揪好騎 Maps 支援</title>
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: light dark; --fg: #14241c; --body: #33443b; --bg: #f3f7f4; --brand: #17694a; }
+@media (prefers-color-scheme: dark) { :root { --fg: #eef3f0; --body: #c9d6cf; --bg: #0f1613; --brand: #5ccb9a; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.75 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; overflow-wrap: anywhere; }
+main { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 0; word-break: keep-all; }
+h2 { font-size: 20px; margin: 36px 0 6px; }
+h3 { font-size: 17px; margin: 20px 0 2px; }
+p, li { margin: 0 0 8px; color: var(--body); }
+ul { padding-left: 1.2em; margin: 0; }
+a { color: var(--brand); }
+nav { margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><h1>揪好騎 Maps 支援</h1></header>
+<p>機車車隊用的導航：一起排行程、邊騎邊通話、在地圖上看到彼此。</p>
+<h2>回報問題</h2>
+<p>請到 <a href="https://github.com/PACO630/RideTogether/issues">GitHub 回報</a>，寫下手機型號、iOS 版本，還有當時在做什麼。那裡是公開的，請不要寫個人資料。也可以在 App 裡點右上角的頭像，再點「意見回報」。</p>
+<h2>常見問題</h2>
+<h3>怎麼找朋友加入車隊？</h3>
+<p>打開「車隊」分頁，點「邀請朋友」，把連結傳給朋友，或讓朋友掃 QR Code。朋友要先裝好揪好騎 Maps。</p>
+<h3>為什麼地圖上看不到隊友？</h3>
+<p>兩個人都要加入語音，而且都打開「分享我的位置」，才會看到彼此。離開語音就停止分享，只有坐你後座的人還會收到你的位置。</p>
+<h3>沒有手機訊號還能通話嗎？</h3>
+<p>靠得夠近時可以，手機會改用藍牙或直連 Wi-Fi 互連。請允許「區域網路」和「藍牙」，並保持 Wi-Fi 和藍牙打開。距離拉遠會斷，靠近或有訊號後會自己接回來。</p>
+<h3>沒有網路可以導航嗎？</h3>
+<p>可以。先在有 Wi-Fi 的地方打開右上角頭像的「個人檔案與設定」，下載台灣離線地圖，之後找路、找店、看地圖都不用網路。</p>
+<h3>路線會避開機車不能走的路嗎？</h3>
+<p>會照你選的車牌算。白牌不走國道和快速道路，也會提醒兩段式左轉；黃牌和紅牌可以走快速道路，不走國道。資料可能和現場不同，請以現場標誌為準。</p>
+<h3>有人不想待在車隊了，或想請人離開？</h3>
+<p>在「車隊」分頁可以自己退出，點某台車也可以把那個人踢出車隊。每個人的音量也能單獨調整或靜音。</p>
+<h3>支援哪些地方？</h3>
+<p>導航、店家和道路資料只有台灣，包含澎湖、金門、馬祖。</p>
+<h2>騎車安全</h2>
+<p>騎車時請不要操作手機，路線和提醒僅供參考，請以現場標誌與路況為準。</p>
+<h2>資料來源</h2>
+<ul><li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap 貢獻者</a>，ODbL 1.0</li><li><a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation</a>，CDLA Permissive 2.0</li><li><a href="https://opensource.foursquare.com/os-places/">Foursquare Open Source Places</a>，Apache 2.0</li><li><a href="https://data.gov.tw/license">交通部觀光署</a>，政府資料開放授權條款第 1 版</li><li><a href="https://data.gov.tw/license">台灣中油</a>，政府資料開放授權條款第 1 版</li><li><a href="https://data.gov.tw/license">經濟部商業發展署</a>，政府資料開放授權條款第 1 版</li><li><a href="https://data.gov.tw/dataset/15221">警察廣播電臺即時路況</a>，政府資料開放授權條款第 1 版</li><li><a href="https://protomaps.com">Protomaps</a>，離線底圖，BSD 3-Clause</li><li><a href="https://www.naturalearthdata.com">Natural Earth</a>，公有領域</li><li><a href="https://fonts.google.com/noto">Noto Sans</a>，SIL OFL 1.1</li><li><a href="https://openfreemap.org">OpenFreeMap／OpenMapTiles</a>，線上底圖</li><li><a href="https://github.com/valhalla/valhalla">Valhalla</a>，MIT</li><li><a href="https://github.com/maplibre/maplibre-native">MapLibre Native</a>，BSD 2-Clause</li><li><a href="https://webrtc.org">WebRTC</a>，BSD 3-Clause</li></ul>
+<nav><a href="privacy.html">隱私權政策</a></nav>
+</main>
+</body>
+</html>
